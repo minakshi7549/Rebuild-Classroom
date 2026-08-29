@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CircuitStep - Adaptive Tutor</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <div class="container">
+
+        <!-- ================= HEADER ================= -->
+
+        <header>
+
+            <h1>⚡ CircuitStep</h1>
+
+            <p class="subtitle">
+                Adaptive Digital Electronics Tutor
+            </p>
+
+            <p class="description">
+                Learn concepts at your own pace through
+                personalized questions and feedback.
+            </p>
+
+        </header>
+
+
+        <!-- ================= TOPIC SELECTION ================= -->
+
+        <div class="card" id="topicSelection">
+
+            <h2>Choose a Topic</h2>
+
+            <p>
+                Select a topic to start your personalized
+                learning path.
+            </p>
+
+
+            <button
+                class="topic"
+                onclick="startTopic('Logic Gates')">
+
+                🔌 Logic Gates
+
+            </button>
+
+
+            <button
+                class="topic"
+                onclick="startTopic('Boolean Algebra')">
+
+                🧮 Boolean Algebra
+
+            </button>
+
+
+            <button
+                class="topic"
+                onclick="startTopic('Flip-Flops')">
+
+                💾 Flip-Flops
+
+            </button>
+
+        </div>
+
+
+
+        <!-- ================= LEARNING AREA ================= -->
+
+        <div
+            class="card"
+            id="learningArea"
+            style="display: none;">
+
+            <!-- Topic Name -->
+
+            <h2 id="topicTitle">
+                Logic Gates
+            </h2>
+
+
+            <!-- Difficulty -->
+
+            <div class="level-box">
+
+                Current Level:
+
+                <strong id="level">
+                    Beginner
+                </strong>
+
+            </div>
+
+
+            <!-- Question -->
+
+            <p id="question">
+                Question will appear here.
+            </p>
+
+
+            <!-- Answer Options -->
+
+            <div id="options">
+
+            </div>
+
+
+            <!-- Feedback -->
+
+            <p id="feedback">
+
+            </p>
+            
+            <div id="adaptiveStatus" class="adaptive-status">
+
+    <strong>Adaptive Engine</strong>
+
+    <p id="adaptiveMessage">
+        Your responses will guide your learning path.
+    </p>
+
+</div>
+
+
+            <!-- Next Button -->
+
+            <button
+                id="nextBtn"
+                onclick="nextQuestion()"
+                style="display: none;">
+
+                Next Question →
+
+            </button>
+
+        </div>
+
+
+
+        <!-- ================= PROGRESS ================= -->
+
+        <div class="progress-card">
+
+            <h3>
+                📊 Your Learning Progress
+            </h3>
+
+
+            <div class="stats">
+
+                <div class="stat">
+
+                    <span class="stat-label">
+                        Progress
+                    </span>
+
+                    <strong id="progress">
+                        0%
+                    </strong>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <span class="stat-label">
+                        Score
+                    </span>
+
+                    <strong id="score">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="stat">
+
+                    <span class="stat-label">
+                        Attempted
+                    </span>
+
+                    <strong id="attempted">
+                        0
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================= HOW IT WORKS ================= -->
+
+        <div class="info-card">
+
+            <h3>
+                💡 How CircuitStep Adapts
+            </h3>
+
+            <p>
+                Your answers guide the next step in your
+                learning journey.
+            </p>
+
+            <div class="adaptation">
+
+                <div>
+                    <strong>✓ Correct</strong>
+                    <br>
+                    Move towards a more challenging concept.
+                </div>
+
+
+                <div>
+                    <strong>↻ Incorrect</strong>
+                    <br>
+                    Review the concept before progressing.
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
